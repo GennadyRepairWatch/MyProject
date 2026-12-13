@@ -1,13 +1,20 @@
 import { MetadataRoute } from 'next';
+import { SERVICES } from '@/lib/constants';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://watch-repair.com.ua';
+  const baseUrl = 'https://www.watch-repair.com.ua';
+  const lastModified = new Date();
 
   return [
-    { url: baseUrl, lastModified: new Date(), priority: 1.0 },
-    { url: `${baseUrl}/services`, lastModified: new Date(), priority: 0.8 },
-    { url: `${baseUrl}/prices`, lastModified: new Date(), priority: 0.8 },
-    { url: `${baseUrl}/portfolio`, lastModified: new Date(), priority: 0.7 },
-    { url: `${baseUrl}/order`, lastModified: new Date(), priority: 0.6 },
+    { url: baseUrl, lastModified, priority: 1.0 },
+    { url: `${baseUrl}/prices`, lastModified, priority: 0.9 },
+    ...SERVICES.map((service) => ({
+      url: `${baseUrl}/services/${service.id}`,
+      lastModified,
+      priority: 0.8,
+    })),
+    { url: `${baseUrl}/portfolio`, lastModified, priority: 0.7 },
+    { url: `${baseUrl}/order`, lastModified, priority: 0.5 },
+    { url: `${baseUrl}/privacy`, lastModified, priority: 0.3 },
   ];
 }

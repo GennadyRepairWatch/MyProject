@@ -33,7 +33,7 @@ const InformationPage = () => {
         <hr className="border-slate-800 mb-24" />
 
         {/* РАЗДЕЛ 2: Условия сервиса */}
-        <section className="mb-24">
+        <section id="terms" className="mb-24 scroll-mt-28">
           <FileText className="w-12 h-12 text-amber-500 mx-auto mb-6" />
           <h2 className="text-3xl md:text-5xl font-serif mb-8 text-amber-500 uppercase tracking-widest">
             Условия сервиса
@@ -42,7 +42,7 @@ const InformationPage = () => {
           <div className="space-y-8 text-slate-300 leading-relaxed text-lg">
             <p>
               <span className="font-bold text-white block mb-2 uppercase text-sm tracking-widest">2.1. Прием и диагностика</span>
-              Любая оценка стоимости на сайте является ориентировочной. Окончательная цена формируется только после полной диагностики механизма в нашей мастерской в Киеве. Стандартный срок репассажа составляет от 3 до 14 рабочих дней.
+              Любая оценка стоимости на сайте является ориентировочной. Окончательная цена формируется только после полной диагностики механизма в нашей мастерской в Харькове. Стандартный срок репассажа составляет от 3 до 14 рабочих дней.
             </p>
             <p>
               <span className="font-bold text-white block mb-2 uppercase text-sm tracking-widest">2.2. Гарантийные обязательства</span>

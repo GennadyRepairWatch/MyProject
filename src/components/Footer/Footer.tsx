@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Instagram, Facebook, MapPin, Phone, Clock, Github,  } from "lucide-react";
+import { Instagram, MapPin, Phone, Clock } from "lucide-react";
 
 const TelegramIcon = ({ size = 18, color = "currentColor" }) => (
   <svg
@@ -18,7 +18,7 @@ const TelegramIcon = ({ size = 18, color = "currentColor" }) => (
 );
 
 const Footer = () => (
-    <footer className="bg-slate-950 border-t border-slate-800 pt-16 pb-8">
+    <footer className="bg-slate-950 border-t border-slate-800 pt-16 pb-24 md:pb-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           <div className="col-span-1 md:col-span-2">
@@ -30,14 +30,11 @@ const Footer = () => (
               Профессиональное обслуживание швейцарских часов премиум-класса. Возвращаем точность и блеск вашим любимым механизмам с 2004 года.
             </p>
             <div className="flex space-x-4">
-              <Link href="https://www.instagram.com/kharkov_watchrepair?igsh=MW9xZzltZTU2cHUxbQ%3D%3D" className="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center hover:bg-amber-600 hover:border-amber-600 transition-all">
+              <Link href="https://www.instagram.com/kharkov_watchrepair" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center hover:bg-amber-600 hover:border-amber-600 transition-all">
                 <Instagram color="white" size={18} />
               </Link>
-              <Link href="https://t.me/GennadiyB1981" className="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center hover:bg-amber-600 hover:border-amber-600 transition-all">
+              <Link href="https://t.me/GennadiyB1981" target="_blank" rel="noopener noreferrer" aria-label="Telegram" className="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center hover:bg-amber-600 hover:border-amber-600 transition-all">
                 <TelegramIcon color="white" size={18} />
-              </Link>
-              <Link className="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center hover:bg-amber-600 hover:border-amber-600 transition-all" href="https://github.com/Iliya-Kushnir">
-                <Github color="white" size={18} />
               </Link>
             </div>
           </div>
@@ -45,10 +42,10 @@ const Footer = () => (
           <div>
             <h4 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Навигация</h4>
             <ul className="space-y-4 text-slate-400 text-sm">
-              <li><Link href="/" className="hover:text-amber-500">Услуги</Link></li>
+              <li><Link href="/#services" className="hover:text-amber-500">Услуги</Link></li>
               <li><Link href="/portfolio" className="hover:text-amber-500">Портфолио</Link></li>
               <li><Link href="/prices" className="hover:text-amber-500">Прайс-лист</Link></li>
-              <li><Link href="/privacy" className="hover:text-amber-500">Контакты</Link></li>
+              <li><Link href="/#contacts" className="hover:text-amber-500">Контакты</Link></li>
             </ul>
           </div>
   
@@ -62,8 +59,8 @@ const Footer = () => (
               <li className="flex items-center gap-3">
                 <Phone className="text-amber-500 w-5 h-5 shrink-0" />
                 <div className="flex flex-col">
-                  <span>+380 (97) 075-40-94</span>
-                  <span >+380 (95) 739-86-14</span>
+                  <a href="tel:+380970754094" className="hover:text-amber-500">+380 (97) 075-40-94</a>
+                  <a href="tel:+380957398614" className="hover:text-amber-500">+380 (95) 739-86-14</a>
                 </div>
               </li>
               <li className="flex items-center gap-3">
@@ -78,7 +75,7 @@ const Footer = () => (
           <p>© {new Date().getFullYear()} ChronoMaster Elite. Все права защищены.</p>
           <div className="flex space-x-6">
             <Link href="/privacy" className="hover:text-amber-500">Политика конфиденциальности</Link>
-            <Link href="/privacy" className="hover:text-amber-500">Условия сервиса</Link>
+            <Link href="/privacy#terms" className="hover:text-amber-500">Условия сервиса</Link>
           </div>
         </div>
       </div>

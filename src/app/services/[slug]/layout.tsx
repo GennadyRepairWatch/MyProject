@@ -29,7 +29,9 @@ export async function generateMetadata({
       "мастер по часам", 
       service.title.toLowerCase()
     ],
+    alternates: { canonical: `/services/${slug}` },
     openGraph: {
+      url: `/services/${slug}`,
       title: `${service.title} | Gennady Service Харьков`,
       description: service.description,
       images: [{ url: service.image || "/og-image.jpg", width: 1200, height: 630 }],

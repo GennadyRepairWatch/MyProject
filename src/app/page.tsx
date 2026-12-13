@@ -3,7 +3,6 @@ import Link from "next/link";
 // import ApplicationForm from "@/components/ApplicationForm/AppplicationForm";
 import { Settings, Sparkles, Clock, Hammer, ArrowRight, Truck, MapPin } from 'lucide-react';
 import { SERVICES, PORTFOLIO, REASONS } from "@/lib/constants";
-import SupabaseCheck from "@/components/CheckSupabase/SupabaseCheck";
 import dynamic from "next/dynamic";
 
 const IconMap: any = {
@@ -32,8 +31,7 @@ export default function Home() {
 
   return (
     <div className="overflow-hidden">
-      <SupabaseCheck />
-      <section className="relative h-[95vh] flex items-center overflow-hidden">
+      <section className="relative min-h-[95vh] flex items-center overflow-hidden pt-28 pb-24 md:pt-20 md:pb-16">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-slate-950/90"></div>
         </div>
@@ -60,6 +58,8 @@ export default function Home() {
               <span>Настенные</span>
               <span className="text-slate-700">•</span>
               <span>Карманные</span>
+              <span className="text-slate-700">•</span>
+              <span>С кукушкой</span>
             </div>
 
             {/* Акцент на доставке по Украине */}
@@ -113,6 +113,52 @@ export default function Home() {
                 </Link>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* Напольные, настенные часы и часы с кукушкой */}
+      <section className="py-24 bg-slate-950 border-b border-slate-800" id="interior-clocks">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 className="text-sm font-bold text-amber-500 uppercase tracking-[0.3em] mb-4">Не только наручные</h2>
+              <h3 className="text-4xl md:text-5xl font-serif text-white mb-6">Ремонт напольных, настенных часов и часов с кукушкой</h3>
+              <p className="text-slate-300 text-lg leading-relaxed mb-6">
+                Восстанавливаем маятниковые и интерьерные часы: напольные, настенные, настольные, каминные и часы с кукушкой — в том числе старинные и антикварные.
+              </p>
+              <ul className="space-y-3 mb-8">
+                {[
+                  'Чистка, смазка и регулировка механизма',
+                  'Ремонт и настройка боя',
+                  'Восстановление механизма кукушки',
+                  'Ремонт маятниковых механизмов',
+                  'Реставрация старинных часов',
+                ].map((item) => (
+                  <li key={item} className="text-slate-400 flex items-center gap-3">
+                    <div className="w-1.5 h-1.5 bg-amber-600 rounded-full shrink-0"></div> {item}
+                  </li>
+                ))}
+              </ul>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <a href="#contacts" className="bg-amber-600 hover:bg-amber-700 text-white px-8 py-4 rounded-sm text-sm font-bold uppercase tracking-widest transition-all text-center">
+                  Оставить заявку
+                </a>
+                <a href="tel:+380970754094" className="bg-white/10 hover:bg-white/20 text-white px-8 py-4 rounded-sm text-sm font-bold uppercase tracking-widest transition-all text-center border border-white/20">
+                  Позвонить мастеру
+                </a>
+              </div>
+            </div>
+            <div className="bg-slate-900 border border-slate-800 rounded-sm p-8 md:p-12">
+              <Clock className="w-12 h-12 text-amber-500 mb-6" />
+              <p className="text-2xl text-white font-serif mb-4">Ремонт маятниковых механизмов — от 1200 грн</p>
+              <p className="text-slate-400 leading-relaxed mb-4">
+                Полная разборка и чистка старинных часов — от 2000 грн. Точная стоимость определяется после диагностики.
+              </p>
+              <p className="text-slate-400 leading-relaxed">
+                Не знаете, что с часами? Пришлите фото или видео в форме заявки или в Telegram — подскажем, что можно сделать.
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -202,10 +248,10 @@ export default function Home() {
                  <div>
                    <h4 className="text-amber-500 font-bold uppercase tracking-widest text-xs mb-4">Свяжитесь с нами</h4>
                    <div className="flex flex-col">
-                    <p className="text-2xl text-white font-serif">+380 (97) 075-40-94</p>
-                    <p className="text-2xl text-white font-serif">+380 (95) 739-86-14</p>
+                    <a href="tel:+380970754094" className="text-2xl text-white font-serif hover:text-amber-500 transition-colors">+380 (97) 075-40-94</a>
+                    <a href="tel:+380957398614" className="text-2xl text-white font-serif hover:text-amber-500 transition-colors">+380 (95) 739-86-14</a>
                    </div>
-                   <p className="text-slate-400 mt-2">watchrepair.requests@gmail.com</p>
+                   <a href="mailto:watchrepair.requests@gmail.com" className="block text-slate-400 mt-2 hover:text-amber-500 transition-colors">watchrepair.requests@gmail.com</a>
                  </div>
                  <div>
                    <h4 className="text-amber-500 font-bold uppercase tracking-widest text-xs mb-4">Режим работы</h4>

@@ -11,12 +11,14 @@ export const metadata: Metadata = {
     "замена батарейки в часах стоимость",
     "прайс лист ремонт часов"
   ],
+  alternates: { canonical: "/prices" },
   openGraph: {
+    url: "/prices",
     title: "Прайс-лист на ремонт часов | Gennady Service",
     description: "Честные и прозрачные цены на ремонт часов любой сложности в Харькове. Посмотрите наш прайс онлайн.",
     type: "website",
     locale: "ru_UA",
-    // url: "https://gennady-service.vercel.app/pricing", // Раскомментируйте и вставьте ваш URL
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   }
 };
 

@@ -14,11 +14,14 @@ export const metadata: Metadata = {
     "портфолио часового мастера", 
     "восстановление циферблата часов"
   ],
+  alternates: { canonical: "/portfolio" },
   openGraph: {
+    url: "/portfolio",
     title: "Портфолио ремонта часов — До и После | Gennady Service",
     description: "Оцените качество нашей работы: от полировки корпуса до полного восстановления сложных часовых механизмов.",
     type: "website",
     locale: "ru_UA",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   }
 };
 

@@ -9,11 +9,14 @@ export const metadata: Metadata = {
     "узнать статус ремонта часов",
     "Gennady Service проверка заказа"
   ],
+  alternates: { canonical: "/order" },
   openGraph: {
+    url: "/order",
     title: "Проверка статуса ремонта часов онлайн | Gennady Service",
     description: "Онлайн-трекинг вашего заказа. Узнайте, на каком этапе находится восстановление ваших часов прямо сейчас.",
     type: "website",
     locale: "ru_UA",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   }
 };
 

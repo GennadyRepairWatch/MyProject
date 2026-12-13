@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/admin', '/login'],
     },
-    sitemap: 'https://watch-repair.com.ua/sitemap.xml',
+    sitemap: 'https://www.watch-repair.com.ua/sitemap.xml',
   };
 }
