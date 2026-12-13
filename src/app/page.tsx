@@ -251,13 +251,16 @@ export default function Home() {
                     <a href="tel:+380970754094" className="text-2xl text-white font-serif hover:text-amber-500 transition-colors">+380 (97) 075-40-94</a>
                     <a href="tel:+380957398614" className="text-2xl text-white font-serif hover:text-amber-500 transition-colors">+380 (95) 739-86-14</a>
                    </div>
+                   <div className="flex flex-wrap gap-3 mt-4">
+                    <a href="viber://chat?number=%2B380970754094" className="inline-flex items-center px-4 py-2 rounded-sm text-sm font-bold uppercase tracking-widest text-white bg-[#7360f2] hover:opacity-90 transition-opacity">Написать в Viber</a>
+                    <a href="https://t.me/GennadiyB1981" target="_blank" rel="noopener noreferrer" className="inline-flex items-center px-4 py-2 rounded-sm text-sm font-bold uppercase tracking-widest text-white bg-[#229ED9] hover:opacity-90 transition-opacity">Написать в Telegram</a>
+                   </div>
                    <a href="mailto:watchrepair.requests@gmail.com" className="block text-slate-400 mt-2 hover:text-amber-500 transition-colors">watchrepair.requests@gmail.com</a>
                  </div>
                  <div>
                    <h4 className="text-amber-500 font-bold uppercase tracking-widest text-xs mb-4">Режим работы</h4>
                    <p className="text-lg text-white">Пн – Пт: 12:00 – 18:00</p>
-                   <p className="text-lg text-white">Сб: 11:00 – 17:00</p>
-                   <p className="text-slate-400 mt-2">Вс: Выходной</p>
+                   <p className="text-slate-400 mt-2">Сб–Вс: выходной</p>
                  </div>
                </div>
             </div>

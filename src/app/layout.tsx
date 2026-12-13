@@ -111,6 +111,14 @@ export default function RootLayout({
                   "telephone": "+380970754094",
                   "email": "watchrepair.requests@gmail.com",
                   "areaServed": "UA",
+                  "openingHoursSpecification": [
+                    {
+                      "@type": "OpeningHoursSpecification",
+                      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                      "opens": "12:00",
+                      "closes": "18:00"
+                    }
+                  ],
                   "sameAs": [
                     "https://www.instagram.com/kharkov_watchrepair",
                     "https://t.me/GennadiyB1981"

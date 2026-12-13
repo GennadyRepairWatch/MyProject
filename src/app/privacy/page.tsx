@@ -68,15 +68,15 @@ const InformationPage = () => {
             <div className="space-y-4">
               <Phone className="w-8 h-8 text-amber-600 mx-auto" />
               <p className="font-bold text-white uppercase text-xs tracking-widest">Связь</p>
-              <p>+380 (97) 075-40-94</p>
-              <p>+380 (95) 739-86-14</p>
+              <p><a href="tel:+380970754094" className="hover:text-amber-500">+380 (97) 075-40-94</a></p>
+              <p><a href="tel:+380957398614" className="hover:text-amber-500">+380 (95) 739-86-14</a></p>
               <p>watchrepair.requests@gmail.com</p>
             </div>
             <div className="space-y-4">
               <Clock className="w-8 h-8 text-amber-600 mx-auto" />
               <p className="font-bold text-white uppercase text-xs tracking-widest">График</p>
-              <p>Пн-Сб: 12:00 – 18:00</p>
-              <p>Вс: Выходной</p>
+              <p>Пн–Пт: 12:00 – 18:00</p>
+              <p>Сб–Вс: выходной</p>
             </div>
           </div>
 

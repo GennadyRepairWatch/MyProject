@@ -17,6 +17,13 @@ const TelegramIcon = ({ size = 18, color = "currentColor" }) => (
   </svg>
 );
 
+const ViberIcon = ({ size = 18, color = "currentColor" }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M12 2C6.5 2 3 4.8 3 10.5c0 3.3 1.2 5.6 3.5 6.9V21l3.2-2.6c.7.1 1.5.1 2.3.1 5.5 0 9-2.8 9-8S17.5 2 12 2Z" />
+    <path d="M9.2 7.5c.4-.3.9-.2 1.1.2l.6 1.2c.2.4.1.8-.2 1.1l-.4.3c.4 1 1.3 1.9 2.3 2.3l.3-.4c.3-.3.7-.4 1.1-.2l1.2.6c.4.2.5.7.2 1.1-.6.8-1.5 1.1-2.4.8-2-.7-3.6-2.3-4.3-4.3-.3-.9 0-1.8.5-2.7Z" />
+  </svg>
+);
+
 const Footer = () => (
     <footer className="bg-slate-950 border-t border-slate-800 pt-16 pb-24 md:pb-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -36,6 +43,9 @@ const Footer = () => (
               <Link href="https://t.me/GennadiyB1981" target="_blank" rel="noopener noreferrer" aria-label="Telegram" className="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center hover:bg-amber-600 hover:border-amber-600 transition-all">
                 <TelegramIcon color="white" size={18} />
               </Link>
+              <a href="viber://chat?number=%2B380970754094" aria-label="Viber" className="w-10 h-10 rounded-full border border-slate-700 flex items-center justify-center hover:bg-amber-600 hover:border-amber-600 transition-all">
+                <ViberIcon color="white" size={18} />
+              </a>
             </div>
           </div>
           
@@ -65,7 +75,7 @@ const Footer = () => (
               </li>
               <li className="flex items-center gap-3">
                 <Clock className="text-amber-500 w-5 h-5 shrink-0" />
-                <span>Пн-Сб: 12:00 – 18:00</span>
+                <span>Пн–Пт: 12:00 – 18:00<br />Сб–Вс: выходной</span>
               </li>
             </ul>
           </div>
