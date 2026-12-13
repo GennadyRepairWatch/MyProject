@@ -41,7 +41,7 @@ export const SERVICES: Service[] = [
     description: 'Перепокрытие корпусов в хром, никель, серебро.',
     fullDescription: 'Перепокрытие корпусов часов в хром, никель, серебро.',
     price: 'от 2,000 ₴',
-    duration: '5-7 дней',
+    duration: 'от 1 месяца',
     icon: 'Sparkles',
     features: [
       'Хромирование',
